@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Web Suite">
+  <listeners>
+    <listener class-name="com.capstone.listeners.TestListener"/>
+  </listeners>
+  <test name="Selenium - MakeMyTrip round trip flight booking">
+    <classes>
+      <class name="com.capstone.web.tests.FlightBookingTest"/>
+    </classes>
+  </test>
+</suite>

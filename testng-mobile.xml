@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Mobile Suite">
+  <listeners>
+    <listener class-name="com.capstone.listeners.TestListener"/>
+  </listeners>
+  <test name="Appium - MakeMyTrip on Chrome for Android">
+    <classes>
+      <class name="com.capstone.mobile.tests.MobileFlightSearchTest"/>
+    </classes>
+  </test>
+</suite>
